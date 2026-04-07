@@ -1,0 +1,9 @@
+epochs: 50
+batch_size : 2048
+lr : 0.001
+cross_layers : 6
+deep_layers : [128,16,2]
+weight : 12.9
+num_experts : 12
+low_rank : 55
+drop : 0.2
