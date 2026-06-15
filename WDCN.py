@@ -42,7 +42,11 @@ low_rank = params.get("low_rank", None)  # default input_dim/4
 drop_rate = params.get("drop", 0.2)
 mask_threshold = params.get("mask_threshold", 1e-4)  # Threshold for masking ineffective interactions
 
-
+weight_decay = params.get("weight_decay", 1e-4)      # L2 regularization
+patience = params.get("patience", 15)                # Early stopping patience
+min_delta = params.get("min_delta", 1e-4)            # Min improvement to reset patience
+lr_factor = params.get("lr_factor", 0.5)             # LR scheduler reduction factor
+lr_patience = params.get("lr_patience", 5) 
 
 class DataReader:
     def __init__(self, file_path):
